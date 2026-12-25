@@ -1,106 +1,42 @@
-<h1 align="center">Hi, I'm Given Glorious</h1>
-<h3 align="center"> Student. </h3>
+# Given Glorious
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=givenglorious&label=Profile%20views&color=0e75b6&style=flat" alt="givenglorious" />
-</p>
+Computer Science student building practical Python, OCR, and LLM tools.
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Python-3.12-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python 3.12"/>
-  <img src="https://img.shields.io/badge/AI%20Engineering-111827?style=for-the-badge" alt="AI Engineering"/>
-  <img src="https://img.shields.io/badge/RAG-111827?style=for-the-badge" alt="RAG"/>
-  <img src="https://img.shields.io/badge/LLM-111827?style=for-the-badge" alt="LLM"/>
-</p>
+Currently focused on **RAG**, **AI agents / MCP**, and shipping small tools that solve real problems.
 
 ---
 
-### About Me
+### Selected Projects
 
-* 🔭 Currently working on **RAG and LLM projects**
-* 🌱 Currently learning **AI Agents, MCP, and deployment**
-* 💬 Ask me about **Python, NLP, Computer Vision, and Machine Learning**
-* 👯 Open to collaborating on **AI and open-source projects**
-* ⚡ I like building things and figuring out how they work
-
----
-
-### What I've Built
-
-* 🧾 **OCR LLM Extractor** — Extracting data from receipts and turning it into structured Excel files
-* 🧹 **Doc2Cleaner** — A small Python library for cleaning messy text data
-* 🔎 **RAG System** — Working with document retrieval, embeddings, vector search, and LLMs
-* 🩺 **Skin Cancer Classification** — Image classification using TensorFlow and transfer learning
+| Project | What it does | Stack |
+| :--- | :--- | :--- |
+| [**ocr-llm-extractor**](https://github.com/givenglorious/ocr-llm-extractor) | Extracts structured, categorized data from receipt PDFs and images straight to Excel. Also listed for free on Agensi.io. | Python, Tesseract, PyMuPDF, Groq (`openai/gpt-oss-20b`), Pydantic |
+| [**Doc2Cleaner**](https://github.com/givenglorious/Doc2Cleaner) | Lightweight library that cleans messy scraped text (URLs, emojis, symbols, noise) for NLP workflows. | Python |
+| [**rag**](https://github.com/givenglorious/rag) | Experiments with document retrieval, embeddings, vector search, and LLMs. *(WIP)* | Python |
+| [**Skin-Cancer-Classification**](https://github.com/givenglorious/Skin-Cancer-Classification-using-CNN-TensorFlow-Keras-) | Image classification model built with transfer learning in TensorFlow and Keras. | TensorFlow, Keras |
+| [**tiktok_auto_dm**](https://github.com/givenglorious/tiktok_auto_dm) | Automation script to keep TikTok streaks alive without doomscrolling. | Python, Selenium |
 
 ---
 
-### Languages and Tools
-
-<p align="left">
-
-<a href="https://www.python.org" target="_blank">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="40" height="40" alt="Python"/>
-</a>
-
-<a href="https://www.tensorflow.org/" target="_blank">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/tensorflow/tensorflow-original.svg" width="40" height="40" alt="TensorFlow"/>
-</a>
-
-<a href="https://scikit-learn.org/" target="_blank">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/scikitlearn/scikitlearn-original.svg" width="40" height="40" alt="Scikit-learn"/>
-</a>
-
-<a href="https://pandas.pydata.org/" target="_blank">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pandas/pandas-original.svg" width="40" height="40" alt="Pandas"/>
-</a>
-
-<a href="https://numpy.org/" target="_blank">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/numpy/numpy-original.svg" width="40" height="40" alt="NumPy"/>
-</a>
-
-<a href="https://git-scm.com/" target="_blank">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" width="40" height="40" alt="Git"/>
-</a>
-
-<a href="https://github.com/" target="_blank">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg" width="40" height="40" alt="GitHub"/>
-</a>
-
-</p>
-
----
-
-### Currently Learning
+### Stack
 
 <p>
-  <img src="https://img.shields.io/badge/RAG-111827?style=flat-square" alt="RAG"/>
-  <img src="https://img.shields.io/badge/LLM-111827?style=flat-square" alt="LLM"/>
-  <img src="https://img.shields.io/badge/AI%20Agents-111827?style=flat-square" alt="AI Agents"/>
-  <img src="https://img.shields.io/badge/MCP-111827?style=flat-square" alt="MCP"/>
-  <img src="https://img.shields.io/badge/Deployment-111827?style=flat-square" alt="Deployment"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="32" height="32" alt="Python" title="Python" />&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/tensorflow/tensorflow-original.svg" width="32" height="32" alt="TensorFlow" title="TensorFlow" />&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/scikitlearn/scikitlearn-original.svg" width="32" height="32" alt="scikit-learn" title="scikit-learn" />&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pandas/pandas-original.svg" width="32" height="32" alt="Pandas" title="Pandas" />&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/numpy/numpy-original.svg" width="32" height="32" alt="NumPy" title="NumPy" />&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" width="32" height="32" alt="Git" title="Git" />&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg" width="32" height="32" alt="GitHub" title="GitHub" />
 </p>
 
 ---
 
-### Connect
+### Links
 
-<p align="left">
+[GitHub](https://github.com/givenglorious) · [Instagram](https://www.instagram.com/givenglorious_/) · [givenglorious@gmail.com](mailto:givenglorious@gmail.com)
 
-<a href="https://github.com/givenglorious">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-</a>
+<br>
 
-<a href="https://www.linkedin.com/">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-</a>
-
-<a href="https://www.instagram.com/givenglorious_/">
-<img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
-</a>
-
-</p>
-
----
-
-<p align="center">
-  <i>Still learning, still building.</i>
-</p>
+<sub>Still learning, still building.</sub>
+<sub><img src="https://komarev.com/ghpvc/?username=givenglorious&label=views&color=6e7681&style=flat-square" alt="profile views" align="right" /></sub>
