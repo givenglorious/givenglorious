@@ -1,14 +1,14 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:161b22,100:1f2937&height=170&section=header&text=Given%20Glorious&fontSize=44&fontColor=e6edf3&fontAlignY=40&desc=AI%20Student%20%C2%B7%20Python%20%C2%B7%20OCR%20%C2%B7%20LLM%20Tools&descSize=16&descColor=8b949e&descAlignY=66" width="100%" alt="Given Glorious" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,45:0f1c2e,100:1e3a5f&height=190&section=header&text=Given%20Glorious&fontSize=46&fontColor=e6edf3&fontAlignY=38&desc=Undergraduate%20AI%20Student%20%C2%B7%20Building%20with%20Python%20%26%20LLMs&descSize=16&descColor=79c0ff&descAlignY=63&animation=fadeIn" width="100%" alt="Given Glorious" />
 </p>
 
 <p align="center">
-  Building practical Python, OCR, and LLM tools — currently exploring <strong>RAG</strong> and <strong>AI agents / MCP</strong>.
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=3000&pause=1200&color=79C0FF&center=true&vCenter=true&width=640&lines=Undergraduate+AI+Student+%E2%80%A2+Indonesia;OCR+%2B+LLM+Pipelines+%C2%B7+RAG+%C2%B7+AI+Agents+%2F+MCP;Shipping+small+tools+that+solve+real+problems." alt="Typing SVG" />
 </p>
 
 <p align="center">
-  <a href="https://github.com/givenglorious/ocr-llm-extractor"><img src="https://img.shields.io/badge/Latest%20Release-ocr--llm--extractor%20v1.1.0-1f6feb?style=flat-square&logo=github" alt="Latest release" /></a>
-  <img src="https://komarev.com/ghpvc/?username=givenglorious&label=views&color=30363d&style=flat-square" alt="profile views" />
+  <a href="https://github.com/givenglorious/ocr-llm-extractor"><img src="https://img.shields.io/badge/Featured-ocr--llm--extractor%20v1.1.0-1f6feb?style=flat-square&logo=github" alt="Featured project" /></a>
+  <img src="https://komarev.com/ghpvc/?username=givenglorious&label=views&color=1f2937&style=flat-square" alt="profile views" />
 </p>
 
 ---
@@ -52,24 +52,24 @@
 ### GitHub Activity
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=givenglorious&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=e6edf3&text_color=8b949e&icon_color=58a6ff&rank_icon=github" height="165" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=givenglorious&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=e6edf3&text_color=8b949e&langs_count=6" height="165" alt="Top Languages" />
+  <img src="https://github-readme-stats.vercel.app/api?username=givenglorious&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=79c0ff&text_color=8b949e&icon_color=58a6ff&rank_icon=github" height="165" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=givenglorious&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=79c0ff&text_color=8b949e&langs_count=6" height="165" alt="Top Languages" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=givenglorious&theme=github-dark-blue&hide_border=true&background=0D1117&ring=58A6FF&fire=58A6FF&currStreakLabel=E6EDF3&sideLabels=8B949E&dates=6E7681" height="155" alt="GitHub Streak" />
+  <img src="https://streak-stats.demolab.com/?user=givenglorious&theme=tokyonight&hide_border=true&background=0D1117&ring=58A6FF&fire=79C0FF&currStreakLabel=E6EDF3&sideLabels=8B949E&dates=6E7681" height="155" alt="GitHub Streak" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=givenglorious&bg_color=0d1117&color=8b949e&line=58a6ff&point=e6edf3&area=true&area_color=1f6feb&hide_border=true&title_color=e6edf3" width="96%" alt="Contribution Graph" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=givenglorious&bg_color=0d1117&color=8b949e&line=58a6ff&point=e6edf3&area=true&area_color=1e3a5f&hide_border=true&title_color=79c0ff" width="96%" alt="Contribution Graph" />
 </p>
 
 ---
 
 <p align="center">
-  <a href="https://github.com/givenglorious"><img src="https://img.shields.io/badge/GitHub-givenglorious-161b22?style=for-the-badge&logo=github&logoColor=e6edf3" alt="GitHub" /></a>&nbsp;
-  <a href="https://www.instagram.com/givenglorious_/"><img src="https://img.shields.io/badge/Instagram-@givenglorious__-161b22?style=for-the-badge&logo=instagram&logoColor=e6edf3" alt="Instagram" /></a>&nbsp;
-  <a href="mailto:givenglorious@gmail.com"><img src="https://img.shields.io/badge/Email-givenglorious%40gmail.com-161b22?style=for-the-badge&logo=gmail&logoColor=e6edf3" alt="Email" /></a>
+  <a href="https://github.com/givenglorious"><img src="https://img.shields.io/badge/GitHub-givenglorious-0f1c2e?style=for-the-badge&logo=github&logoColor=79c0ff" alt="GitHub" /></a>&nbsp;
+  <a href="https://www.instagram.com/givenglorious_/"><img src="https://img.shields.io/badge/Instagram-@givenglorious__-0f1c2e?style=for-the-badge&logo=instagram&logoColor=79c0ff" alt="Instagram" /></a>&nbsp;
+  <a href="mailto:givenglorious@gmail.com"><img src="https://img.shields.io/badge/Email-givenglorious%40gmail.com-0f1c2e?style=for-the-badge&logo=gmail&logoColor=79c0ff" alt="Email" /></a>
 </p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:161b22,100:1f2937&height=90&section=footer" width="100%" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,45:0f1c2e,100:1e3a5f&height=95&section=footer" width="100%" alt="" />
