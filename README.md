@@ -1,15 +1,11 @@
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:161b22,100:1f2937&height=170&section=header&text=Given%20Glorious&fontSize=44&fontColor=e6edf3&fontAlignY=40&desc=AI%20Student%20%C2%B7%20Python%20%C2%B7%20OCR%20%C2%B7%20LLM%20Tools&descSize=16&descColor=8b949e&descAlignY=66" width="100%" alt="Given Glorious" />
-</p>
+# Given Glorious
 
-<p align="center">
-  Building practical Python, OCR, and LLM tools — currently exploring <strong>RAG</strong> and <strong>AI agents / MCP</strong>.
-</p>
+AI Student · Python · OCR · LLM Tools
 
-<p align="center">
-  <a href="https://github.com/givenglorious/ocr-llm-extractor"><img src="https://img.shields.io/badge/Latest%20Release-ocr--llm--extractor%20v1.1.0-1f6feb?style=flat-square&logo=github" alt="Latest release" /></a>
-  <img src="https://komarev.com/ghpvc/?username=givenglorious&label=views&color=30363d&style=flat-square" alt="profile views" />
-</p>
+Building practical Python, OCR, and LLM tools — currently exploring **RAG** and **AI agents / MCP**.
+
+<a href="https://github.com/givenglorious/ocr-llm-extractor"><img src="https://img.shields.io/badge/Latest%20Release-ocr--llm--extractor%20v1.1.0-1f6feb?style=flat-square&logo=github" alt="Latest release" /></a>
+<img src="https://komarev.com/ghpvc/?username=givenglorious&label=views&color=30363d&style=flat-square" alt="profile views" />
 
 ---
 
@@ -88,5 +84,3 @@
   <a href="https://www.instagram.com/givenglorious_/"><img src="https://img.shields.io/badge/Instagram-@givenglorious__-161b22?style=for-the-badge&logo=instagram&logoColor=e6edf3" alt="Instagram" /></a>&nbsp;
   <a href="mailto:givenglorious@gmail.com"><img src="https://img.shields.io/badge/Email-givenglorious%40gmail.com-161b22?style=for-the-badge&logo=gmail&logoColor=e6edf3" alt="Email" /></a>
 </p>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:161b22,100:1f2937&height=90&section=footer" width="100%" alt="" />
