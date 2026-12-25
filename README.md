@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,45:0f1c2e,100:1e3a5f&height=190&section=header&text=Given%20Glorious&fontSize=46&fontColor=e6edf3&fontAlignY=38&desc=Undergraduate%20AI%20Student%20%C2%B7%20Building%20with%20Python%20%26%20LLMs&descSize=16&descColor=79c0ff&descAlignY=63&animation=fadeIn" width="100%" alt="Given Glorious" />
+  <img src="./assets/header.svg" width="100%" alt="Given Glorious" />
 </p>
 
 <p align="center">
@@ -72,4 +72,6 @@
   <a href="mailto:givenglorious@gmail.com"><img src="https://img.shields.io/badge/Email-givenglorious%40gmail.com-0f1c2e?style=for-the-badge&logo=gmail&logoColor=79c0ff" alt="Email" /></a>
 </p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,45:0f1c2e,100:1e3a5f&height=95&section=footer" width="100%" alt="" />
+<p align="center">
+  <img src="./assets/footer.svg" width="100%" alt="" />
+</p>
