@@ -1,10 +1,11 @@
 # Given Glorious
 
-Student · Python · LLM 
+Student · Python · AI Agents · Computer Vision
 
-Building practical Python, OCR, and LLM tools — currently exploring **RAG** and **AI agents / MCP**.
+Building practical **AI agent skills**, **OCR/LLM tools**, and **real-time computer vision** apps — currently exploring **RAG** and **MCP**.
 
-<a href="https://github.com/givenglorious/ocr-llm-extractor"><img src="https://img.shields.io/badge/Latest%20Release-ocr--llm--extractor%20v1.1.0-1f6feb?style=flat-square&logo=github" alt="Latest release" /></a>
+<a href="https://github.com/givenglorious/obsessive/releases/tag/v1.1.0"><img src="https://img.shields.io/badge/Latest%20Release-obsessive%20v1.1.0-7c3aed?style=flat-square&logo=github" alt="obsessive v1.1.0" /></a>
+<a href="https://github.com/givenglorious/ocr-llm-extractor"><img src="https://img.shields.io/badge/ocr--llm--extractor-v1.1.0-1f6feb?style=flat-square&logo=github" alt="ocr-llm-extractor v1.1.0" /></a>
 <img src="https://komarev.com/ghpvc/?username=givenglorious&label=views&color=30363d&style=flat-square" alt="profile views" />
 
 ---
@@ -13,11 +14,12 @@ Building practical Python, OCR, and LLM tools — currently exploring **RAG** an
 
 | Project | What it does | Stack |
 | :--- | :--- | :--- |
-| [**ocr-llm-extractor**](https://github.com/givenglorious/ocr-llm-extractor) | Extracts structured, categorized data from receipt PDFs and images straight to Excel. Listed for free on Agensi.io. | Python, Tesseract, PyMuPDF, Groq (`openai/gpt-oss-20b`), Pydantic |
+| [**obsessive**](https://github.com/givenglorious/obsessive) `v1.1.0` | AI agent skill for visionary thinking, multi-lens reframing, competitor teardowns, and read-only cross-project innovation. | Agent Skills (`SKILL.md`), Python |
+| [**HoopVision**](https://github.com/givenglorious/HoopVision) `v1.0.0-beta` | First-person 3D basketball game powered by real-time webcam computer vision. | JavaScript, Three.js, MediaPipe |
+| [**ocr-llm-extractor**](https://github.com/givenglorious/ocr-llm-extractor) `v1.1.0` | Extracts structured, categorized data from receipt PDFs and images straight to Excel. Listed free on Agensi.io. | Python, Tesseract, PyMuPDF, Groq, Pydantic |
 | [**Doc2Cleaner**](https://github.com/givenglorious/Doc2Cleaner) | Lightweight library that cleans messy scraped text (URLs, emojis, symbols, noise) for NLP workflows. | Python |
-| [**rag**](https://github.com/givenglorious/rag) | Experiments with document retrieval, embeddings, vector search, and LLMs. *(WIP)* | Python |
+| [**tiktok_auto_dm**](https://github.com/givenglorious/tiktok_auto_dm) | Automation script to keep TikTok streaks alive without doomscrolling *(+ [tiktok_auto_delete_repost](https://github.com/givenglorious/tiktok_auto_delete_repost))*. | Python, Selenium |
 | [**Skin-Cancer-Classification**](https://github.com/givenglorious/Skin-Cancer-Classification-using-CNN-TensorFlow-Keras-) | Image classification model built with transfer learning in TensorFlow and Keras. | TensorFlow, Keras |
-| [**tiktok_auto_dm**](https://github.com/givenglorious/tiktok_auto_dm) | Automation script to keep TikTok streaks alive without doomscrolling. | Python, Selenium |
 
 ---
 
@@ -38,6 +40,7 @@ Building practical Python, OCR, and LLM tools — currently exploring **RAG** an
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/scikitlearn/scikitlearn-original.svg" width="42" height="42" alt="scikit-learn" title="scikit-learn" />&nbsp;&nbsp;
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/opencv/opencv-original.svg" width="42" height="42" alt="OpenCV" title="OpenCV" />&nbsp;&nbsp;
   <img src="https://cdn.simpleicons.org/mediapipe/0097A7" width="42" height="42" alt="MediaPipe" title="MediaPipe" />&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/threedotjs/FFFFFF" width="42" height="42" alt="Three.js" title="Three.js" />&nbsp;&nbsp;
   <img src="https://cdn.simpleicons.org/langchain/79C0FF" width="42" height="42" alt="LangChain" title="LangChain" />&nbsp;&nbsp;
   <img src="https://cdn.simpleicons.org/pydantic/E92063" width="42" height="42" alt="Pydantic" title="Pydantic" />&nbsp;&nbsp;
   <img src="https://cdn.simpleicons.org/huggingface/FFD21E" width="42" height="42" alt="Hugging Face" title="Hugging Face / Sentence-Transformers" />
@@ -52,6 +55,7 @@ Building practical Python, OCR, and LLM tools — currently exploring **RAG** an
 </p>
 
 <p align="center">
+  <img src="https://img.shields.io/badge/Agent%20Skills%20%2F%20MCP-161b22?style=flat-square" alt="Agent Skills / MCP" />
   <img src="https://img.shields.io/badge/Groq-161b22?style=flat-square&logoColor=f55036" alt="Groq" />
   <img src="https://img.shields.io/badge/FAISS-161b22?style=flat-square" alt="FAISS" />
   <img src="https://img.shields.io/badge/Tesseract%20OCR-161b22?style=flat-square" alt="Tesseract OCR" />
@@ -65,8 +69,8 @@ Building practical Python, OCR, and LLM tools — currently exploring **RAG** an
 ### GitHub Activity
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=givenglorious&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=e6edf3&text_color=8b949e&icon_color=58a6ff&rank_icon=github" height="165" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=givenglorious&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=e6edf3&text_color=8b949e&langs_count=6" height="165" alt="Top Languages" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=givenglorious&theme=github_dark" height="170" alt="GitHub Stats" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=givenglorious&theme=github_dark" height="170" alt="Top Languages" />
 </p>
 
 <p align="center">
