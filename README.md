@@ -1,6 +1,6 @@
 # Given Glorious
 
-AI Student · Python · OCR · LLM Tools
+Student · Python · LLM 
 
 Building practical Python, OCR, and LLM tools — currently exploring **RAG** and **AI agents / MCP**.
 
