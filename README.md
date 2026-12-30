@@ -15,7 +15,6 @@ Building practical **AI agent skills**, **OCR/LLM tools**, and **real-time compu
 | Project | What it does | Stack |
 | :--- | :--- | :--- |
 | [**obsessive**](https://github.com/givenglorious/obsessive) `v1.1.0` | AI agent skill for visionary thinking, multi-lens reframing, competitor teardowns, and read-only cross-project innovation. | Agent Skills (`SKILL.md`), Python |
-| [**HoopVision**](https://github.com/givenglorious/HoopVision) `v1.0.0-beta` | First-person 3D basketball game powered by real-time webcam computer vision. | JavaScript, Three.js, MediaPipe |
 | [**ocr-llm-extractor**](https://github.com/givenglorious/ocr-llm-extractor) `v1.1.0` | Extracts structured, categorized data from receipt PDFs and images straight to Excel. Listed free on Agensi.io. | Python, Tesseract, PyMuPDF, Groq, Pydantic |
 | [**Doc2Cleaner**](https://github.com/givenglorious/Doc2Cleaner) | Lightweight library that cleans messy scraped text (URLs, emojis, symbols, noise) for NLP workflows. | Python |
 | [**tiktok_auto_dm**](https://github.com/givenglorious/tiktok_auto_dm) | Automation script to keep TikTok streaks alive without doomscrolling *(+ [tiktok_auto_delete_repost](https://github.com/givenglorious/tiktok_auto_delete_repost))*. | Python, Selenium |
