@@ -1,6 +1,6 @@
 # Given Glorious
 
-Student · Python · AI Agents · Computer Vision
+Student · Python · LLM
 
 Building practical **AI agent skills**, **OCR/LLM tools**, and **real-time computer vision** apps — currently exploring **RAG** and **MCP**.
 
