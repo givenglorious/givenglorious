@@ -2,7 +2,7 @@
 
 Student · Python · LLM
 
-Building practical **AI agent skills**, **OCR/LLM tools**, and **real-time computer vision** apps — currently exploring **RAG** and **MCP**.
+Building practical **AI agent skills**, **OCR/LLM**, and **real-time computer vision** apps — currently exploring **RAG** and **MCP**.
 
 <a href="https://github.com/givenglorious/obsessive/releases/tag/v1.1.0"><img src="https://img.shields.io/badge/Latest%20Release-obsessive%20v1.1.0-7c3aed?style=flat-square&logo=github" alt="obsessive v1.1.0" /></a>
 <a href="https://github.com/givenglorious/ocr-llm-extractor"><img src="https://img.shields.io/badge/ocr--llm--extractor-v1.1.0-1f6feb?style=flat-square&logo=github" alt="ocr-llm-extractor v1.1.0" /></a>
