@@ -4,7 +4,7 @@ Student · Python · LLM
 
 Building practical **AI agent skills**, **OCR/LLM**, and **real-time computer vision** apps — currently exploring **RAG** and **MCP**.
 
-<a href="https://github.com/givenglorious/obsessive/releases/tag/v1.1.0"><img src="https://img.shields.io/badge/Latest%20Release-obsessive%20v1.1.0-7c3aed?style=flat-square&logo=github" alt="obsessive v1.1.0" /></a>
+<a href="https://github.com/givenglorious/HoopVision/releases/tag/v1.02-beta"><img src="https://img.shields.io/badge/Latest%20Release-HoopVision%20v1.02--beta-f97316?style=flat-square&logo=github" alt="HoopVision v1.02-beta" /></a>
 <a href="https://github.com/givenglorious/ocr-llm-extractor"><img src="https://img.shields.io/badge/ocr--llm--extractor-v1.1.0-1f6feb?style=flat-square&logo=github" alt="ocr-llm-extractor v1.1.0" /></a>
 <img src="https://komarev.com/ghpvc/?username=givenglorious&label=views&color=30363d&style=flat-square" alt="profile views" />
 
@@ -14,7 +14,7 @@ Building practical **AI agent skills**, **OCR/LLM**, and **real-time computer vi
 
 | Project | What it does | Stack |
 | :--- | :--- | :--- |
-| [**obsessive**](https://github.com/givenglorious/obsessive) `v1.1.0` | AI agent skill for visionary thinking, multi-lens reframing, competitor teardowns, and read-only cross-project innovation. | Agent Skills (`SKILL.md`), Python |
+| [**HoopVision**](https://github.com/givenglorious/HoopVision) `v1.02-beta` | First-person 3D basketball game powered by real-time webcam computer vision. | JavaScript, Three.js, MediaPipe |
 | [**ocr-llm-extractor**](https://github.com/givenglorious/ocr-llm-extractor) `v1.1.0` | Extracts structured, categorized data from receipt PDFs and images straight to Excel. Listed free on Agensi.io. | Python, Tesseract, PyMuPDF, Groq, Pydantic |
 | [**Doc2Cleaner**](https://github.com/givenglorious/Doc2Cleaner) | Lightweight library that cleans messy scraped text (URLs, emojis, symbols, noise) for NLP workflows. | Python |
 | [**tiktok_auto_dm**](https://github.com/givenglorious/tiktok_auto_dm) | Automation script to keep TikTok streaks alive without doomscrolling *(+ [tiktok_auto_delete_repost](https://github.com/givenglorious/tiktok_auto_delete_repost))*. | Python, Selenium |
